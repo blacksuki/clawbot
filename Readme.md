@@ -1,5 +1,6 @@
 # Prepare:
-在macos下安装docker engine，不用安装docker desktop，绕过公司的限制。而且也很容易切换到国内的镜像源，完美替代podman
+在macos下安装docker engine，不用安装docker desktop，绕过公司的限制。
+而且也很容易切换到国内的镜像源，完美替代podman
 1. 安装 Docker CLI：打开终端，运行以下命令安装 Docker 命令行界面。
     brew install docker
 2. 安装 Colima：使用 Homebrew 安装 Colima，它是一个轻量级的虚拟机管理工具，可以用来运行 Docker 引擎。
@@ -10,15 +11,10 @@
 
 
 # Step 2：选择基础镜像（安全优先）
-
 推荐：
-
 ubuntu:22.04（兼容性最好）
-
 或 debian:bookworm-slim（更轻量）
-
 👉 不推荐 alpine（curl + bash 安装脚本容易踩坑）
-
 ---
 
 # OpenClaw Agent 本地单机部署文档（macOS）
